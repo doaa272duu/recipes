@@ -1,7 +1,6 @@
 import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
-
 const dataUrl =
     'https://raw.githubusercontent.com/doaa272duu/recipes/main/makeup.json';
 const pink = Color(0xFFD63A7A);
