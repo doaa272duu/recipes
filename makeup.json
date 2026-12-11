@@ -1,0 +1,139 @@
+{
+ "products": [
+  {
+   "brand": "Huda Beauty",
+   "name": "Easy Bake Loose Powder",
+   "category": "بودرة",
+   "price": 40,
+   "emoji": "💨",
+   "details": "بودرة سائبة لتثبيت المكياج وتقليل اللمعان.",
+   "image": ""
+  },
+  {
+   "brand": "Huda Beauty",
+   "name": "Mini Easy Bake Loose Powder",
+   "category": "بودرة",
+   "price": 25,
+   "emoji": "💨",
+   "details": "الحجم الصغير من البودرة السائبة، مناسب للحقيبة.",
+   "image": ""
+  },
+  {
+   "brand": "Huda Beauty",
+   "name": "Easy Bake Pressed Powder",
+   "category": "بودرة",
+   "price": 40,
+   "emoji": "🪞",
+   "details": "بودرة مضغوطة بلمسة مطفية.",
+   "image": ""
+  },
+  {
+   "brand": "Huda Beauty",
+   "name": "#FauxFilter Concealer",
+   "category": "كونسيلر",
+   "price": 31,
+   "emoji": "✨",
+   "details": "كونسيلر مطفي لتغطية الهالات والعيوب.",
+   "image": ""
+  },
+  {
+   "brand": "Huda Beauty",
+   "name": "Easy Blur Foundation",
+   "category": "فاونديشن",
+   "price": 37,
+   "emoji": "🧴",
+   "details": "فاونديشن بتغطية متوسطة قابلة للزيادة.",
+   "image": ""
+  },
+  {
+   "brand": "Huda Beauty",
+   "name": "Liquid Matte Lipstick",
+   "category": "شفاه",
+   "price": 23,
+   "emoji": "💄",
+   "details": "أحمر شفاه سائل بلمسة مطفية.",
+   "image": ""
+  },
+  {
+   "brand": "Huda Beauty",
+   "name": "Easy Bake Puff Duo",
+   "category": "أدوات",
+   "price": 15,
+   "emoji": "🎀",
+   "details": "إسفنجتان لتطبيق البودرة.",
+   "image": ""
+  },
+  {
+   "brand": "Sephora Collection",
+   "name": "Size Up Volumizing Mascara",
+   "category": "عيون",
+   "price": 16,
+   "emoji": "👁️",
+   "details": "ماسكارا لتكثيف الرموش.",
+   "image": ""
+  },
+  {
+   "brand": "Sephora Collection",
+   "name": "It's a Stretch Tubing Mascara",
+   "category": "عيون",
+   "price": 16,
+   "emoji": "👁️",
+   "details": "ماسكارا لإطالة الرموش.",
+   "image": ""
+  },
+  {
+   "brand": "Sephora Collection",
+   "name": "Stretch The Light Mini Palette",
+   "category": "عيون",
+   "price": 12,
+   "emoji": "🎨",
+   "details": "باليت ظلال عيون صغير.",
+   "image": ""
+  },
+  {
+   "brand": "Sephora Collection",
+   "name": "Best Skin Ever Multi-Use Concealer",
+   "category": "كونسيلر",
+   "price": 16,
+   "emoji": "✨",
+   "details": "كونسيلر متعدد الاستخدام.",
+   "image": ""
+  },
+  {
+   "brand": "Sephora Collection",
+   "name": "Best Skin Ever Ultra Slim Concealer",
+   "category": "كونسيلر",
+   "price": 12,
+   "emoji": "✏️",
+   "details": "كونسيلر رفيع للتحديد الدقيق.",
+   "image": ""
+  },
+  {
+   "brand": "Sephora Collection",
+   "name": "Outrageous Plump Lip Gloss",
+   "category": "شفاه",
+   "price": 15,
+   "emoji": "👄",
+   "details": "ملمع شفاه مرطب يعطي مظهر امتلاء.",
+   "image": ""
+  },
+  {
+   "brand": "Sephora Collection",
+   "name": "Colorful 8HR Lip Liner",
+   "category": "شفاه",
+   "price": 13,
+   "emoji": "✏️",
+   "details": "محدد شفاه طويل الثبات.",
+   "image": ""
+  },
+  {
+   "brand": "Sephora Collection",
+   "name": "Watch That Glow Complexion Filter",
+   "category": "إضاءة",
+   "price": 18,
+   "emoji": "🌟",
+   "details": "يعطي البشرة توهجاً ناعماً.",
+   "image": ""
+  }
+ ]
+}
