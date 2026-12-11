@@ -1,148 +1,231 @@
-{
- "products": [
-  {
-   "brand": "Huda Beauty",
-   "name": "Easy Bake Loose Powder",
-   "category": "بودرة",
-   "price": 40,
-   "emoji": "💨",
-   "details": "بودرة سائبة لتثبيت المكياج.",
-   "image": "https://hudabeauty.com/cdn/shop/files/PDP-SECTION1-EASYBAKELOOSEPOWDER-POUNDCAKE-TILE1_a4006f92-8df8-4053-a348-ee20d9d347c7.webp?v=1759866924&width=400"
-  },
-  {
-   "brand": "Huda Beauty",
-   "name": "#FauxFilter Concealer",
-   "category": "كونسيلر",
-   "price": 31,
-   "emoji": "✨",
-   "details": "كونسيلر مطفي للهالات والعيوب.",
-   "image": "https://hudabeauty.com/cdn/shop/files/PDP-SECTION1-FFCONCEALER-SUGARBISCUIT-TILE1_cb2c045a-66a3-4573-9d42-be49d0177d90.webp?v=1762685067&width=400"
-  },
-  {
-   "brand": "Huda Beauty",
-   "name": "#FauxFilter Color Corrector",
-   "category": "كونسيلر",
-   "price": 31,
-   "emoji": "🍒",
-   "details": "مصحح لون لمنطقة تحت العين.",
-   "image": "https://hudabeauty.com/cdn/shop/files/PDP-SECTION1-FFCOLORCORRECTOR-CHERRYBLOSSOM-TILE1.webp?v=1759870811&width=400"
-  },
-  {
-   "brand": "Huda Beauty",
-   "name": "Easy Bake Setting Spray",
-   "category": "مثبت",
-   "price": 31,
-   "emoji": "💦",
-   "details": "سبراي لتثبيت المكياج.",
-   "image": "https://hudabeauty.com/cdn/shop/files/EASYBAKE-SETTINGSPRAY-PDP-FINAL-ECOMM-PACK-2.webp?v=1759671975&width=400"
-  },
-  {
-   "brand": "Huda Beauty",
-   "name": "Blush Filter Liquid Blush",
-   "category": "خدود",
-   "price": 25,
-   "emoji": "🌸",
-   "details": "أحمر خدود سائل.",
-   "image": "https://hudabeauty.com/cdn/shop/files/BLUSH-FILTER-REFRESH_PDP_PACKSHOTS_FINAL_5-STRAWBERRY-CREAM.webp?v=1774949900&width=400"
-  },
-  {
-   "brand": "Huda Beauty",
-   "name": "1 Coat WOW! Mascara",
-   "category": "عيون",
-   "price": 23,
-   "emoji": "👁️",
-   "details": "ماسكارا للتكثيف ورفع الرموش.",
-   "image": "https://hudabeauty.com/cdn/shop/files/PDP-SECTION1-ONECOATWOW-TILE1_68e2c868-9346-4aa4-8938-ef4aad4d85e6.webp?v=1759671895&width=400"
-  },
-  {
-   "brand": "Huda Beauty",
-   "name": "Easy Bake Marshmallow Puff & Sponge",
-   "category": "أدوات",
-   "price": 19,
-   "emoji": "🎀",
-   "details": "إسفنجة بوجهين لتطبيق البودرة.",
-   "image": "https://hudabeauty.com/cdn/shop/files/PDP-SECTION1-MARSHMALLOWPUFFSPONGE-TILE1.jpg?v=1793464511&width=400"
-  },
-  {
-   "brand": "Huda Beauty",
-   "name": "Easy Routine Kit",
-   "category": "مجموعات",
-   "price": 95.4,
-   "emoji": "🎁",
-   "details": "مجموعة برايمر وفاونديشن وبودرة.",
-   "image": "https://hudabeauty.com/cdn/shop/files/01_299b70ee-d553-4ffa-8bad-c41a16345b43.jpg?v=1759760544&width=400"
-  },
-  {
-   "brand": "Sephora Collection",
-   "name": "Size Up Volumizing Mascara",
-   "category": "عيون",
-   "price": 16,
-   "emoji": "👁️",
-   "details": "ماسكارا لتكثيف الرموش.",
-   "image": ""
-  },
-  {
-   "brand": "Sephora Collection",
-   "name": "It's a Stretch Tubing Mascara",
-   "category": "عيون",
-   "price": 16,
-   "emoji": "👁️",
-   "details": "ماسكارا لإطالة الرموش.",
-   "image": ""
-  },
-  {
-   "brand": "Sephora Collection",
-   "name": "Stretch The Light Mini Palette",
-   "category": "عيون",
-   "price": 12,
-   "emoji": "🎨",
-   "details": "باليت ظلال عيون صغير.",
-   "image": ""
-  },
-  {
-   "brand": "Sephora Collection",
-   "name": "Best Skin Ever Multi-Use Concealer",
-   "category": "كونسيلر",
-   "price": 16,
-   "emoji": "✨",
-   "details": "كونسيلر متعدد الاستخدام.",
-   "image": ""
-  },
-  {
-   "brand": "Sephora Collection",
-   "name": "Best Skin Ever Ultra Slim Concealer",
-   "category": "كونسيلر",
-   "price": 12,
-   "emoji": "✏️",
-   "details": "كونسيلر رفيع للتحديد الدقيق.",
-   "image": ""
-  },
-  {
-   "brand": "Sephora Collection",
-   "name": "Outrageous Plump Lip Gloss",
-   "category": "شفاه",
-   "price": 15,
-   "emoji": "👄",
-   "details": "ملمع شفاه مرطب يعطي مظهر امتلاء.",
-   "image": ""
-  },
-  {
-   "brand": "Sephora Collection",
-   "name": "Colorful 8HR Lip Liner",
-   "category": "شفاه",
-   "price": 13,
-   "emoji": "✏️",
-   "details": "محدد شفاه طويل الثبات.",
-   "image": ""
-  },
-  {
-   "brand": "Sephora Collection",
-   "name": "Watch That Glow Complexion Filter",
-   "category": "إضاءة",
-   "price": 18,
-   "emoji": "🌟",
-   "details": "يعطي البشرة توهجاً ناعماً.",
-   "image": ""
+import 'dart:convert';
+import 'package:flutter/material.dart';
+import 'package:http/http.dart' as http;
+
+const dataUrl =
+    'https://raw.githubusercontent.com/doaa272duu/recipes/main/makeup.json';
+const pink = Color(0xFFD63A7A);
+
+void main() => runApp(const GlamApp());
+
+class GlamApp extends StatelessWidget {
+  const GlamApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Glam Store',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        colorSchemeSeed: pink,
+        scaffoldBackgroundColor: const Color(0xFFFFF5F9),
+      ),
+      builder: (context, child) =>
+          Directionality(textDirection: TextDirection.rtl, child: child!),
+      home: const StoreScreen(),
+    );
   }
- ]
+}
+
+// ===== Model =====
+class Product {
+  final String brand, name, category, emoji, details, image;
+  final num price;
+
+  Product.fromJson(Map<String, dynamic> json)
+      : brand = json['brand'] as String,
+        name = json['name'] as String,
+        category = json['category'] as String,
+        emoji = json['emoji'] as String,
+        details = json['details'] as String,
+        image = json['image'] as String? ?? '',
+        price = json['price'] as num;
+}
+
+// ===== Networking =====
+Future<List<Product>> fetchProducts() async {
+  final response = await http
+      .get(Uri.parse(dataUrl))
+      .timeout(const Duration(seconds: 10));
+  if (response.statusCode != 200) {
+    throw Exception('فشل الطلب: ${response.statusCode}');
+  }
+  final data = jsonDecode(utf8.decode(response.bodyBytes));
+  return (data['products'] as List)
+      .map((p) => Product.fromJson(p as Map<String, dynamic>))
+      .toList();
+}
+
+Widget productImage(Product p, double size) {
+  final fallback = Center(child: Text(p.emoji, style: TextStyle(fontSize: size)));
+  if (p.image.isEmpty) return fallback;
+  return Image.network(
+    p.image,
+    fit: BoxFit.contain,
+    // يستخدم وسم img بدل XHR، فيتجاوز منع CORS على الويب
+    webHtmlElementStrategy: WebHtmlElementStrategy.prefer,
+    errorBuilder: (_, __, ___) => fallback,
+  );
+}
+
+// ===== الشاشة الرئيسية مع الفلتر =====
+class StoreScreen extends StatefulWidget {
+  const StoreScreen({super.key});
+
+  @override
+  State<StoreScreen> createState() => _StoreScreenState();
+}
+
+class _StoreScreenState extends State<StoreScreen> {
+  late Future<List<Product>> _products = fetchProducts();
+  String _brand = 'الكل';
+  String _category = 'الكل';
+  String _query = '';
+  bool _cheapFirst = true;
+
+  Widget chips(Iterable<String> values, String selected,
+      void Function(String) onPick) {
+    return Wrap(
+      spacing: 8,
+      runSpacing: 8,
+      children: [
+        for (final v in ['الكل', ...values])
+          ChoiceChip(
+            label: Text(v),
+            selected: v == selected,
+            onSelected: (_) => setState(() => onPick(v)),
+          ),
+      ],
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Glam Store 💄'),
+        centerTitle: true,
+        backgroundColor: pink,
+        foregroundColor: Colors.white,
+        actions: [
+          IconButton(
+            tooltip: 'ترتيب السعر',
+            icon: Icon(_cheapFirst ? Icons.arrow_upward : Icons.arrow_downward),
+            onPressed: () => setState(() {
+              _cheapFirst = !_cheapFirst;
+            }),
+          ),
+        ],
+      ),
+      body: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 700),
+          child: FutureBuilder<List<Product>>(
+            future: _products,
+            builder: (context, snapshot) {
+              if (snapshot.connectionState == ConnectionState.waiting) {
+                return const Center(child: CircularProgressIndicator());
+              }
+              if (snapshot.hasError) {
+                return Center(
+                  child: FilledButton.icon(
+                    onPressed: () => setState(() {
+                      _products = fetchProducts();
+                    }),
+                    icon: const Icon(Icons.refresh),
+                    label: const Text('تعذر التحميل - Retry'),
+                  ),
+                );
+              }
+
+              final all = snapshot.data!;
+              final list = all
+                  .where((p) =>
+                      (_brand == 'الكل' || p.brand == _brand) &&
+                      (_category == 'الكل' || p.category == _category) &&
+                      p.name.toLowerCase().contains(_query.toLowerCase()))
+                  .toList()
+                ..sort((a, b) => _cheapFirst
+                    ? a.price.compareTo(b.price)
+                    : b.price.compareTo(a.price));
+
+              return ListView.builder(
+                padding: const EdgeInsets.all(14),
+                itemCount: list.length + 1,
+                itemBuilder: (context, i) {
+                  // العنصر الأول: البحث والفلاتر
+                  if (i == 0) {
+                    return Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        TextField(
+                          onChanged: (v) => setState(() => _query = v),
+                          decoration: const InputDecoration(
+                            hintText: 'ابحثي عن منتج',
+                            prefixIcon: Icon(Icons.search),
+                          ),
+                        ),
+                        const SizedBox(height: 12),
+                        chips(all.map((p) => p.brand).toSet(), _brand,
+                            (v) => _brand = v),
+                        const SizedBox(height: 8),
+                        chips(all.map((p) => p.category).toSet(), _category,
+                            (v) => _category = v),
+                        const SizedBox(height: 12),
+                        Text('${list.length} منتج'),
+                      ],
+                    );
+                  }
+                  final p = list[i - 1];
+                  return Card(
+                    margin: const EdgeInsets.only(top: 10),
+                    child: ListTile(
+                      contentPadding: const EdgeInsets.all(10),
+                      leading: SizedBox(width: 60, child: productImage(p, 36)),
+                      title: Text(p.name,
+                          style: const TextStyle(fontWeight: FontWeight.bold)),
+                      subtitle: Text('${p.brand} • ${p.category}'),
+                      trailing: Text('\$${p.price}',
+                          style: const TextStyle(fontSize: 18, color: pink)),
+                      onTap: () => showDetails(context, p),
+                    ),
+                  );
+                },
+              );
+            },
+          ),
+        ),
+      ),
+    );
+  }
+
+  void showDetails(BuildContext context, Product p) {
+    showDialog(
+      context: context,
+      builder: (context) => Directionality(
+        textDirection: TextDirection.rtl,
+        child: AlertDialog(
+          title: Text(p.name),
+          content: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              SizedBox(height: 120, child: productImage(p, 72)),
+              Text('${p.brand} • ${p.category}'),
+              const SizedBox(height: 8),
+              Text(p.details, textAlign: TextAlign.center),
+              const SizedBox(height: 8),
+              Text('السعر: \$${p.price}',
+                  style: const TextStyle(fontSize: 20, color: pink)),
+            ],
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(context),
+              child: const Text('إغلاق'),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
 }
