@@ -1,0 +1,148 @@
+{
+ "products": [
+  {
+   "brand": "Huda Beauty",
+   "name": "Easy Bake Loose Powder",
+   "category": "بودرة",
+   "price": 40,
+   "emoji": "💨",
+   "details": "بودرة سائبة لتثبيت المكياج.",
+   "image": "https://hudabeauty.com/cdn/shop/files/PDP-SECTION1-EASYBAKELOOSEPOWDER-POUNDCAKE-TILE1_a4006f92-8df8-4053-a348-ee20d9d347c7.webp?v=1759866924&width=400"
+  },
+  {
+   "brand": "Huda Beauty",
+   "name": "#FauxFilter Concealer",
+   "category": "كونسيلر",
+   "price": 31,
+   "emoji": "✨",
+   "details": "كونسيلر مطفي للهالات والعيوب.",
+   "image": "https://hudabeauty.com/cdn/shop/files/PDP-SECTION1-FFCONCEALER-SUGARBISCUIT-TILE1_cb2c045a-66a3-4573-9d42-be49d0177d90.webp?v=1762685067&width=400"
+  },
+  {
+   "brand": "Huda Beauty",
+   "name": "#FauxFilter Color Corrector",
+   "category": "كونسيلر",
+   "price": 31,
+   "emoji": "🍒",
+   "details": "مصحح لون لمنطقة تحت العين.",
+   "image": "https://hudabeauty.com/cdn/shop/files/PDP-SECTION1-FFCOLORCORRECTOR-CHERRYBLOSSOM-TILE1.webp?v=1759870811&width=400"
+  },
+  {
+   "brand": "Huda Beauty",
+   "name": "Easy Bake Setting Spray",
+   "category": "مثبت",
+   "price": 31,
+   "emoji": "💦",
+   "details": "سبراي لتثبيت المكياج.",
+   "image": "https://hudabeauty.com/cdn/shop/files/EASYBAKE-SETTINGSPRAY-PDP-FINAL-ECOMM-PACK-2.webp?v=1759671975&width=400"
+  },
+  {
+   "brand": "Huda Beauty",
+   "name": "Blush Filter Liquid Blush",
+   "category": "خدود",
+   "price": 25,
+   "emoji": "🌸",
+   "details": "أحمر خدود سائل.",
+   "image": "https://hudabeauty.com/cdn/shop/files/BLUSH-FILTER-REFRESH_PDP_PACKSHOTS_FINAL_5-STRAWBERRY-CREAM.webp?v=1774949900&width=400"
+  },
+  {
+   "brand": "Huda Beauty",
+   "name": "1 Coat WOW! Mascara",
+   "category": "عيون",
+   "price": 23,
+   "emoji": "👁️",
+   "details": "ماسكارا للتكثيف ورفع الرموش.",
+   "image": "https://hudabeauty.com/cdn/shop/files/PDP-SECTION1-ONECOATWOW-TILE1_68e2c868-9346-4aa4-8938-ef4aad4d85e6.webp?v=1759671895&width=400"
+  },
+  {
+   "brand": "Huda Beauty",
+   "name": "Easy Bake Marshmallow Puff & Sponge",
+   "category": "أدوات",
+   "price": 19,
+   "emoji": "🎀",
+   "details": "إسفنجة بوجهين لتطبيق البودرة.",
+   "image": "https://hudabeauty.com/cdn/shop/files/PDP-SECTION1-MARSHMALLOWPUFFSPONGE-TILE1.jpg?v=1793464511&width=400"
+  },
+  {
+   "brand": "Huda Beauty",
+   "name": "Easy Routine Kit",
+   "category": "مجموعات",
+   "price": 95.4,
+   "emoji": "🎁",
+   "details": "مجموعة برايمر وفاونديشن وبودرة.",
+   "image": "https://hudabeauty.com/cdn/shop/files/01_299b70ee-d553-4ffa-8bad-c41a16345b43.jpg?v=1759760544&width=400"
+  },
+  {
+   "brand": "Sephora Collection",
+   "name": "Size Up Volumizing Mascara",
+   "category": "عيون",
+   "price": 16,
+   "emoji": "👁️",
+   "details": "ماسكارا لتكثيف الرموش.",
+   "image": ""
+  },
+  {
+   "brand": "Sephora Collection",
+   "name": "It's a Stretch Tubing Mascara",
+   "category": "عيون",
+   "price": 16,
+   "emoji": "👁️",
+   "details": "ماسكارا لإطالة الرموش.",
+   "image": ""
+  },
+  {
+   "brand": "Sephora Collection",
+   "name": "Stretch The Light Mini Palette",
+   "category": "عيون",
+   "price": 12,
+   "emoji": "🎨",
+   "details": "باليت ظلال عيون صغير.",
+   "image": ""
+  },
+  {
+   "brand": "Sephora Collection",
+   "name": "Best Skin Ever Multi-Use Concealer",
+   "category": "كونسيلر",
+   "price": 16,
+   "emoji": "✨",
+   "details": "كونسيلر متعدد الاستخدام.",
+   "image": ""
+  },
+  {
+   "brand": "Sephora Collection",
+   "name": "Best Skin Ever Ultra Slim Concealer",
+   "category": "كونسيلر",
+   "price": 12,
+   "emoji": "✏️",
+   "details": "كونسيلر رفيع للتحديد الدقيق.",
+   "image": ""
+  },
+  {
+   "brand": "Sephora Collection",
+   "name": "Outrageous Plump Lip Gloss",
+   "category": "شفاه",
+   "price": 15,
+   "emoji": "👄",
+   "details": "ملمع شفاه مرطب يعطي مظهر امتلاء.",
+   "image": ""
+  },
+  {
+   "brand": "Sephora Collection",
+   "name": "Colorful 8HR Lip Liner",
+   "category": "شفاه",
+   "price": 13,
+   "emoji": "✏️",
+   "details": "محدد شفاه طويل الثبات.",
+   "image": ""
+  },
+  {
+   "brand": "Sephora Collection",
+   "name": "Watch That Glow Complexion Filter",
+   "category": "إضاءة",
+   "price": 18,
+   "emoji": "🌟",
+   "details": "يعطي البشرة توهجاً ناعماً.",
+   "image": ""
+  }
+ ]
+}
